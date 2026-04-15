@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "c49e41311486583b",
+    "type": "split",
+    "children": [
+      {
+        "id": "c8505e9e0330a68e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "060546695ba36683",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "3/Tema 3. Sintaxis de los Lenguajes de Programación.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Tema 3. Sintaxis de los Lenguajes de Programación"
+            }
+          },
+          {
+            "id": "1b45b874394cd2ed",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "3/Tema 3.1. Algoritmos para la Preparación de Gramáticas.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Tema 3.1. Algoritmos para la Preparación de Gramáticas"
+            }
+          },
+          {
+            "id": "a0b25e8ef77a1a47",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3/guia-estudio/guia-tema3.1-preparacion-gramaticas.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "guia-tema3.1-preparacion-gramaticas"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2a52813c13fe6ff0",
+    "type": "split",
+    "children": [
+      {
+        "id": "60434b22f8066c9d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "19bb5adfca6c72f6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "638b43b79c03d5ea",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "3acd5fad17619b2b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1bb291b5bb01ee1a",
+    "type": "split",
+    "children": [
+      {
+        "id": "8aa5a5c95ea1baae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "28dec03fbdf208b7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "8695e0a464628646",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "7eedff62113eef56",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "3e8042bda655f6db",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "1e09787c38ba5767",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "a0b25e8ef77a1a47",
+  "lastOpenFiles": [
+    "LP",
+    "3/guia-estudio/guia-estudio/guia-tema3.4-tablas-lr.md",
+    "3/guia-estudio/guia-estudio/guia-tema3.2-descendente.md",
+    "3/guia-estudio/guia-estudio/guia-tema3.1-preparacion-gramaticas.md",
+    "3/guia-estudio/guia-estudio/guia-tema3-overview.md",
+    "3/guia-estudio/guia-estudio/guia-tema3.3-ascendente.md",
+    "3/guia-estudio/guia-estudio/guia-ejercicios-practicar.md",
+    "3/guia-estudio/guia-estudio",
+    "3/Tema 3.1. Algoritmos para la Preparación de Gramáticas.pdf",
+    "3/guia-estudio/guia-tema3.1-preparacion-gramaticas.md",
+    "3/guia-estudio/guia-tema3.2-descendente.md",
+    "3/guia-estudio/guia-tema3-overview.md",
+    "3/guia-estudio/guia-ejercicios-practicar.md",
+    "3/guia-estudio/guia-tema3.3-ascendente.md",
+    "3/Tema 3.2. Analisis Sintáctico Descendente.pdf",
+    "3/~$Tema 3.3. Analisis Sintáctico Ascendente.ppt",
+    "3/guia-estudio/guia-tema3.4-tablas-lr.md",
+    "3/Tema 3. Sintaxis de los Lenguajes de Programación.pdf",
+    "3/Tema 3.4. Construcción de las tablas LR.pdf",
+    "3/guia-estudio/guia-tema3-overview.md/guia-tema3.4-tablas-lr.md",
+    "3/guia-estudio/guia-tema3-overview.md/guia-tema3.3-ascendente.md",
+    "3/guia-estudio/guia-tema3-overview.md/guia-tema3.2-descendente.md",
+    "3/guia-estudio/guia-tema3-overview.md/guia-tema3.1-preparacion-gramaticas.md",
+    "3/guia-estudio/guia-tema3-overview.md/guia-tema3-overview.md",
+    "3/guia-estudio/guia-tema3-overview.md/guia-ejercicios-practicar.md",
+    "3/Cuestionario 2.pdf",
+    "3/examen-practica-tema3.md",
+    "3/guia-estudio",
+    "3/Tema 3.3. Analisis Sintáctico Ascendente.ppt",
+    "3/Ejercicios para  practicar.pdf"
+  ]
+}
